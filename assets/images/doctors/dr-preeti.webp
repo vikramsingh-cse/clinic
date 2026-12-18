@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E2B22"/>
+      <stop offset="40%" stop-color="#2F4A38"/>
+      <stop offset="100%" stop-color="#547A55"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E3CB93"/>
+      <stop offset="50%" stop-color="#C5A15E"/>
+      <stop offset="100%" stop-color="#9C7A39"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#E6EEE3" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2F4A38" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="1000" fill="url(#bgGrad)"/>
+  <rect width="800" height="1000" fill="url(#halo)"/>
+
+  <!-- Gold Hairline Frame -->
+  <rect x="24" y="24" width="752" height="952" rx="28" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" opacity="0.6"/>
+  <rect x="32" y="32" width="736" height="936" rx="20" fill="none" stroke="#FAF3DE" stroke-width="0.75" opacity="0.25"/>
+
+  <!-- Silk curve ornaments in corners -->
+  <path d="M40 90 Q 90 90 90 40" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.5"/>
+  <path d="M760 90 Q 710 90 710 40" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.5"/>
+  <path d="M40 910 Q 90 910 90 960" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.5"/>
+  <path d="M760 910 Q 710 910 710 960" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.5"/>
+
+  <!-- Halo ring -->
+  <circle cx="400" cy="400" r="160" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.45"/>
+  <circle cx="400" cy="400" r="172" fill="none" stroke="#FAF3DE" stroke-width="0.75" stroke-dasharray="4 6" opacity="0.3"/>
+
+  <!-- Elegant Female Aesthetic Silhouette -->
+  <g transform="translate(400, 390) scale(1.15)">
+    <!-- Head / Bun silhouette -->
+    <circle cx="0" cy="-68" r="42" fill="#FAF3DE" opacity="0.88"/>
+    <!-- Sleek hair bun contour -->
+    <path d="M-28 -76 C-40 -100 0 -115 28 -76 C36 -62 30 -42 16 -34 C-4 -24 -24 -46 -28 -76 Z" fill="#E6EEE3" opacity="0.92"/>
+    <!-- Neck & Shoulders -->
+    <path d="M-12 -28 L-12 12 C-14 24 -70 50 -100 110 L100 110 C70 50 14 24 12 12 L12 -28 Z" fill="#FAF3DE" opacity="0.85"/>
+    <!-- Medical collar accent -->
+    <path d="M-28 60 L0 95 L28 60" fill="none" stroke="#C5A15E" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Leaf Divider -->
+  <g transform="translate(400, 690) scale(0.9)">
+    <line x1="-80" y1="0" x2="-25" y2="0" stroke="url(#goldGrad)" stroke-width="1" opacity="0.7"/>
+    <ellipse cx="0" cy="-14" rx="5" ry="11" fill="#E3CB93" opacity="0.9"/>
+    <ellipse cx="-8" cy="-10" rx="4.5" ry="9" fill="#C5A15E" transform="rotate(-30 -8 -10)" opacity="0.85"/>
+    <ellipse cx="8" cy="-10" rx="4.5" ry="9" fill="#C5A15E" transform="rotate(30 8 -10)" opacity="0.85"/>
+    <line x1="25" y1="0" x2="80" y2="0" stroke="url(#goldGrad)" stroke-width="1" opacity="0.7"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="400" y="745" font-family="'Cormorant Garamond', Georgia, serif" font-size="44" font-weight="600" fill="#FAF3DE" text-anchor="middle" letter-spacing="1">Dr. Preeti</text>
+  <text x="400" y="785" font-family="'DM Sans', system-ui, sans-serif" font-size="16" font-weight="500" fill="#E3CB93" text-anchor="middle" letter-spacing="3">BDS · FACIAL AESTHETICS</text>
+  <text x="400" y="820" font-family="'DM Sans', system-ui, sans-serif" font-size="14" fill="#E6EEE3" text-anchor="middle" opacity="0.85">8 Years of Clinical Experience</text>
+
+  <!-- Subtle placeholder badge -->
+  <rect x="280" y="865" width="240" height="32" rx="16" fill="rgba(250, 243, 222, 0.08)" stroke="rgba(197, 161, 94, 0.4)" stroke-width="0.8"/>
+  <text x="400" y="886" font-family="'DM Sans', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E3CB93" text-anchor="middle" letter-spacing="1.5">CLINICAL PROFILE PHOTO COMING SOON</text>
+</svg>

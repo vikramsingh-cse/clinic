@@ -1,0 +1,1026 @@
+{
+  "categories": [
+    {
+      "id": "hair",
+      "label": "Hair Services",
+      "slug": "hair",
+      "tagline": "Restore, strengthen and reimagine your hair with specialist-led care.",
+      "services": [
+        {
+          "id": "hair-transplant",
+          "name": "Hair Transplant (HT)",
+          "slug": "hair-transplant",
+          "overview": "A minimally invasive surgical procedure that relocates healthy hair follicles from donor areas to thinning or balding zones, restoring a natural hairline with lasting results.",
+          "ideal_for": [
+            "Male pattern baldness",
+            "Female hair thinning",
+            "Receding hairline",
+            "Scalp coverage improvement"
+          ],
+          "what_to_expect": [
+            "In-depth scalp analysis and hairline design",
+            "Local anaesthesia for comfort",
+            "Meticulous follicle extraction and placement",
+            "Gradual growth visible from 3–6 months",
+            "Follow-up care plan provided"
+          ],
+          "images": [
+            "assets/images/services/hair/hair-transplant-1.webp"
+          ],
+          "category": "hair",
+          "is_flagship": true,
+          "is_inferred": false
+        },
+        {
+          "id": "fue-hair-transplant",
+          "name": "FUE Hair Transplant",
+          "slug": "fue-hair-transplant",
+          "overview": "Follicular Unit Extraction (FUE) is the gold standard technique for hair restoration — individual follicular units are extracted one by one, leaving no linear scar and allowing a faster recovery.",
+          "ideal_for": [
+            "Those wanting scar-free restoration",
+            "Active individuals",
+            "Limited donor area cases",
+            "Natural density improvement"
+          ],
+          "what_to_expect": [
+            "Pre-procedure blood work and consultation",
+            "Micro-punch extraction of individual grafts",
+            "Artistic placement for natural density",
+            "Minimal downtime — most return to work in 3–5 days",
+            "Dedicated follow-up protocol"
+          ],
+          "images": [
+            "assets/images/services/hair/fue-hair-transplant-1.webp"
+          ],
+          "category": "hair",
+          "is_flagship": true,
+          "is_inferred": false
+        },
+        {
+          "id": "beard-transplant",
+          "name": "Beard Transplant",
+          "slug": "beard-transplant",
+          "overview": "Design and restore a fuller, defined beard using your own follicles. Ideal for patchy growth, scarring, or those seeking a first beard — crafted for a natural masculine look.",
+          "ideal_for": [
+            "Patchy or sparse beard",
+            "Post-scar beard restoration",
+            "Desire for a shaped beard",
+            "Moustache enhancement"
+          ],
+          "what_to_expect": [
+            "Detailed beard design session",
+            "FUE extraction from scalp donor area",
+            "Precise angle and direction placement",
+            "Natural-looking results from 4–6 months",
+            "Minimal scarring and fast recovery"
+          ],
+          "images": [
+            "assets/images/services/hair/beard-transplant-1.webp"
+          ],
+          "category": "hair",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "eyebrow-transplant",
+          "name": "Eyebrow Transplant",
+          "slug": "eyebrow-transplant",
+          "overview": "Reconstruct sparse, over-plucked or scarred eyebrows with individually placed follicles for a natural, defined arch that frames your face beautifully.",
+          "ideal_for": [
+            "Over-plucked brows",
+            "Scarring or alopecia affecting brows",
+            "Naturally sparse eyebrows",
+            "Post-chemotherapy restoration"
+          ],
+          "what_to_expect": [
+            "Personalised brow shape design",
+            "Single-follicle precision placement",
+            "Detailed aftercare instructions",
+            "Full brow growth in 6–9 months",
+            "Long-lasting natural results"
+          ],
+          "images": [
+            "assets/images/services/hair/eyebrow-transplant-1.webp"
+          ],
+          "category": "hair",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "prp-therapy",
+          "name": "PRP Therapy",
+          "slug": "prp-therapy",
+          "overview": "Platelet-Rich Plasma (PRP) therapy uses your own blood's growth factors to stimulate dormant follicles and slow hair fall — a proven non-surgical hair strengthening treatment.",
+          "ideal_for": [
+            "Early-stage hair loss",
+            "Post-transplant recovery support",
+            "Diffuse thinning",
+            "Hair fall reduction"
+          ],
+          "what_to_expect": [
+            "Blood draw and centrifuge processing",
+            "Micro-injection into the scalp",
+            "Session takes approximately 45–60 minutes",
+            "Recommended course of 3–6 sessions",
+            "Progressive improvement with each session"
+          ],
+          "images": [
+            "assets/images/services/hair/prp-therapy-1.webp"
+          ],
+          "category": "hair",
+          "is_flagship": true,
+          "is_inferred": false
+        },
+        {
+          "id": "gfc-therapy",
+          "name": "GFC Therapy",
+          "slug": "gfc-therapy",
+          "overview": "Growth Factor Concentrate (GFC) therapy is an advanced evolution of PRP, delivering a highly concentrated dose of growth factors for superior follicle stimulation and hair density improvement.",
+          "ideal_for": [
+            "Androgenetic alopecia",
+            "Diffuse hair thinning",
+            "Scalp health improvement",
+            "Post-transplant enhancement"
+          ],
+          "what_to_expect": [
+            "Specialised blood processing for high growth factor yield",
+            "Targeted scalp injections",
+            "Minimal discomfort with numbing cream",
+            "3–4 sessions recommended",
+            "Results visible from 2–3 months"
+          ],
+          "images": [
+            "assets/images/services/hair/gfc-therapy-1.webp"
+          ],
+          "category": "hair",
+          "note": "CONFIRM SERVICE IS OFFERED",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "white-hair-removal",
+          "name": "White Hair Removal",
+          "slug": "white-hair-removal",
+          "overview": "Permanent removal of unwanted white or grey facial and body hair using advanced electrolysis — effective where laser cannot treat depigmented hair.",
+          "ideal_for": [
+            "White or grey facial hair",
+            "Unwanted hair unresponsive to laser",
+            "Chin and upper lip hair",
+            "Long-term removal goal"
+          ],
+          "what_to_expect": [
+            "Individual follicle treatment with fine probe",
+            "Sensation similar to a light pinch",
+            "Sessions spaced 2–4 weeks apart",
+            "Gradual and permanent reduction",
+            "Suitable for all skin tones"
+          ],
+          "images": [
+            "assets/images/services/hair/white-hair-removal-1.webp"
+          ],
+          "category": "hair",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "electrolysis",
+          "name": "Electrolysis",
+          "slug": "electrolysis",
+          "overview": "The only FDA-cleared method for permanent hair removal, electrolysis uses a fine probe to destroy individual follicles regardless of hair colour or skin type.",
+          "ideal_for": [
+            "All hair colours including white",
+            "All skin tones",
+            "Small area permanent removal",
+            "PCOS-related hair growth"
+          ],
+          "what_to_expect": [
+            "Consultation and test patch",
+            "Fine probe insertion into each follicle",
+            "Comfortable pace with breaks as needed",
+            "Multiple sessions required for permanence",
+            "Suitable for face and body"
+          ],
+          "images": [
+            "assets/images/services/hair/electrolysis-1.webp"
+          ],
+          "category": "hair",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "hair-replacement",
+          "name": "Hair Wig / Hair Replacement",
+          "slug": "hair-replacement",
+          "overview": "Non-surgical hair replacement systems designed to look and feel completely natural — an immediate solution for significant hair loss where surgery may not be suitable.",
+          "ideal_for": [
+            "Extensive hair loss",
+            "Medical hair loss conditions",
+            "Immediate results desired",
+            "Non-surgical preference"
+          ],
+          "what_to_expect": [
+            "Custom fitting and colour matching",
+            "High-quality, breathable materials",
+            "Styling and maintenance guidance",
+            "Periodic adjustment sessions",
+            "Discreet, natural appearance"
+          ],
+          "images": [
+            "assets/images/services/hair/hair-replacement-1.webp",
+            "assets/images/services/hair/hair-replacement-2.webp"
+          ],
+          "category": "hair",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "hair-loss-consultation",
+          "name": "Hair Loss Consultation",
+          "slug": "hair-loss-consultation",
+          "overview": "A thorough diagnostic session with our specialist to assess the cause, pattern and stage of your hair loss — the essential first step to any effective treatment plan.",
+          "ideal_for": [
+            "Unexplained hair fall",
+            "Planning a hair transplant",
+            "Seeking a second opinion",
+            "Teenage or early-onset hair loss"
+          ],
+          "what_to_expect": [
+            "Detailed medical history review",
+            "Scalp and follicle analysis",
+            "Personalised treatment roadmap",
+            "Honest, transparent guidance",
+            "No pressure, no obligation"
+          ],
+          "images": [
+            "assets/images/services/hair/hair-loss-consultation-1.webp"
+          ],
+          "category": "hair",
+          "is_flagship": false,
+          "is_inferred": false
+        }
+      ]
+    },
+    {
+      "id": "skin",
+      "label": "Skin Services",
+      "slug": "skin",
+      "tagline": "Evidence-based skin treatments for radiance, clarity and lasting confidence.",
+      "services": [
+        {
+          "id": "hydra-facial",
+          "name": "Hydra Facial",
+          "slug": "hydra-facial",
+          "overview": "A multi-step skin resurfacing treatment that simultaneously cleanses, exfoliates, extracts and hydrates — leaving skin visibly refreshed, smooth and luminous in a single session.",
+          "ideal_for": [
+            "Dull or dehydrated skin",
+            "Clogged pores",
+            "Uneven skin tone",
+            "Pre-event skin prep"
+          ],
+          "what_to_expect": [
+            "Cleanse and peel step",
+            "Painless extraction with vortex suction",
+            "Serum infusion tailored to your skin",
+            "Immediate glow with no downtime",
+            "60–75 minute session"
+          ],
+          "images": [
+            "assets/images/services/skin/hydra-facial-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": true,
+          "is_inferred": false
+        },
+        {
+          "id": "chemical-peel",
+          "name": "Chemical Peel",
+          "slug": "chemical-peel",
+          "overview": "Medical-grade chemical solutions applied to the skin to accelerate cell turnover, treating sun damage, pigmentation, fine lines and uneven texture with precision.",
+          "ideal_for": [
+            "Sun-damaged skin",
+            "Fine lines and dullness",
+            "Mild acne scars",
+            "Uneven skin tone"
+          ],
+          "what_to_expect": [
+            "Skin analysis and peel selection",
+            "Tingling sensation during application",
+            "Peeling over 3–7 days (depth-dependent)",
+            "Smoother, brighter skin revealed",
+            "SPF essential post-treatment"
+          ],
+          "images": [
+            "assets/images/services/skin/chemical-peel-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "medical-peel",
+          "name": "Medical Peel",
+          "slug": "medical-peel",
+          "overview": "Deeper, physician-supervised peels targeting stubborn pigmentation, moderate acne scarring and significant texture irregularities — calibrated precisely for Indian skin tones.",
+          "ideal_for": [
+            "Stubborn melasma",
+            "Moderate acne scarring",
+            "Deeper texture issues",
+            "Hyperpigmentation"
+          ],
+          "what_to_expect": [
+            "Medical consultation before treatment",
+            "Customised formulation for your skin",
+            "Monitored application by the doctor",
+            "Structured recovery and aftercare plan",
+            "Visible results after healing"
+          ],
+          "images": [
+            "assets/images/services/skin/medical-peel-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "microneedling",
+          "name": "Microneedling",
+          "slug": "microneedling",
+          "overview": "Controlled micro-injuries stimulate the skin's natural collagen production, progressively improving scars, pores, fine lines and overall skin texture over a treatment course.",
+          "ideal_for": [
+            "Acne scars",
+            "Enlarged pores",
+            "Fine lines",
+            "Skin texture improvement"
+          ],
+          "what_to_expect": [
+            "Numbing cream applied prior",
+            "Precision microneedle device over face",
+            "Mild redness for 24–48 hours",
+            "3–6 sessions recommended",
+            "Collagen remodelling over 4–6 weeks"
+          ],
+          "images": [
+            "assets/images/services/skin/microneedling-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": true,
+          "is_inferred": false
+        },
+        {
+          "id": "skin-brightening",
+          "name": "Skin Brightening",
+          "slug": "skin-brightening",
+          "overview": "A tailored combination of treatments — IV drips, topicals and in-clinic procedures — designed to even skin tone, reduce dullness and restore natural radiance.",
+          "ideal_for": [
+            "Dull or tired-looking skin",
+            "Post-inflammatory hyperpigmentation",
+            "Uneven complexion",
+            "Desire for a healthy glow"
+          ],
+          "what_to_expect": [
+            "Skin analysis and tone mapping",
+            "Customised brightening protocol",
+            "Combination of in-clinic and home care",
+            "Progressive results over 4–8 weeks",
+            "Maintenance plan recommended"
+          ],
+          "images": [
+            "assets/images/services/skin/skin-brightening-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "acne-and-acne-scars",
+          "name": "Acne & Acne Scars",
+          "slug": "acne-and-acne-scars",
+          "overview": "A comprehensive programme combining medical management of active acne with targeted scar treatments — addressing both the condition and its aftermath for clear, smooth skin.",
+          "ideal_for": [
+            "Active acne breakouts",
+            "Post-acne scarring",
+            "Hormonal acne",
+            "Recurring cystic acne"
+          ],
+          "what_to_expect": [
+            "Medical assessment of acne grade",
+            "Prescription management if required",
+            "In-clinic peels, light therapy or microneedling",
+            "Scar-specific treatments as needed",
+            "Structured follow-up programme"
+          ],
+          "images": [
+            "assets/images/services/skin/acne-and-acne-scars-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "pigmentation-melasma",
+          "name": "Pigmentation & Melasma",
+          "slug": "pigmentation-melasma",
+          "overview": "Specialist treatment for all forms of skin pigmentation — from post-inflammatory marks to deep hormonal melasma — using evidence-based protocols calibrated for South Asian skin.",
+          "ideal_for": [
+            "Melasma and chloasma",
+            "Sun spots and age spots",
+            "Post-inflammatory pigmentation",
+            "Uneven complexion"
+          ],
+          "what_to_expect": [
+            "Dermoscopic pigment analysis",
+            "Combined topical and in-clinic protocol",
+            "Laser, peel or light therapy as indicated",
+            "Sun protection guidance essential",
+            "Maintenance plan to prevent recurrence"
+          ],
+          "images": [
+            "assets/images/services/skin/pigmentation-melasma-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "dermal-fillers",
+          "name": "Dermal Fillers",
+          "slug": "dermal-fillers",
+          "overview": "Hyaluronic acid-based fillers carefully placed to restore volume, smooth deep lines and enhance facial contours — with natural-looking results and no surgery required.",
+          "ideal_for": [
+            "Nasolabial folds",
+            "Under-eye hollows",
+            "Lip enhancement",
+            "Cheek and jawline definition"
+          ],
+          "what_to_expect": [
+            "Detailed facial assessment and goal-setting",
+            "Topical anaesthesia for comfort",
+            "Precise micro-injection technique",
+            "Immediate visible results",
+            "Results last 6–18 months depending on area"
+          ],
+          "images": [
+            "assets/images/services/skin/dermal-fillers-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "dark-circles",
+          "name": "Dark Circles",
+          "slug": "dark-circles",
+          "overview": "Targeted treatment for under-eye darkening using a combination of filler, PRP, chemical peels and topical therapy — determined by the underlying cause for each individual.",
+          "ideal_for": [
+            "Vascular dark circles",
+            "Hollow under-eye area",
+            "Pigmented under-eye skin",
+            "Tired-looking appearance"
+          ],
+          "what_to_expect": [
+            "Cause-specific diagnosis (pigment vs. vascular vs. hollow)",
+            "Treatment matched to cause",
+            "Gradual improvement over 4–8 weeks",
+            "Home care protocol provided",
+            "Top-up sessions available"
+          ],
+          "images": [
+            "assets/images/services/skin/dark-circles-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "stretch-marks",
+          "name": "Stretch Marks",
+          "slug": "stretch-marks",
+          "overview": "Microneedling, laser and topical combination therapy to visibly reduce the appearance of stretch marks on the abdomen, thighs, arms and other body areas.",
+          "ideal_for": [
+            "Post-pregnancy stretch marks",
+            "Rapid growth-related marks",
+            "Weight change striations",
+            "Skin texture improvement on body"
+          ],
+          "what_to_expect": [
+            "Assessment of mark depth and age",
+            "Combined treatment protocol",
+            "Multiple sessions for best results",
+            "Gradual fading and texture improvement",
+            "Home care regimen provided"
+          ],
+          "images": [
+            "assets/images/services/skin/stretch-marks-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "medical-dermatology",
+          "name": "Medical Dermatology",
+          "slug": "medical-dermatology",
+          "overview": "Diagnosis and medical management of skin conditions — from eczema and psoriasis to rosacea — by a qualified specialist with a clinical, evidence-based approach.",
+          "ideal_for": [
+            "Eczema and dermatitis",
+            "Psoriasis",
+            "Rosacea",
+            "Unexplained skin conditions"
+          ],
+          "what_to_expect": [
+            "Full dermatological examination",
+            "Diagnosis and treatment plan",
+            "Prescription management if required",
+            "Ongoing monitoring and follow-up",
+            "Referral if specialist input is needed"
+          ],
+          "images": [
+            "assets/images/services/skin/medical-dermatology-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "skin-consultation",
+          "name": "Skin Consultation",
+          "slug": "skin-consultation",
+          "overview": "A one-to-one skin assessment with our specialist to understand your skin type, concerns and goals — forming the foundation of any effective, personalised skincare plan.",
+          "ideal_for": [
+            "First-time patients",
+            "Multiple skin concerns",
+            "Confused by skincare options",
+            "Seeking a personalised plan"
+          ],
+          "what_to_expect": [
+            "In-depth skin history and lifestyle review",
+            "Visual and dermoscopic assessment",
+            "Honest, evidence-based recommendations",
+            "Written treatment summary provided",
+            "No obligation to proceed"
+          ],
+          "images": [
+            "assets/images/services/skin/skin-consultation-1.webp"
+          ],
+          "category": "skin",
+          "is_flagship": false,
+          "is_inferred": false
+        }
+      ]
+    },
+    {
+      "id": "laser",
+      "label": "Laser Treatments",
+      "slug": "laser",
+      "tagline": "US-FDA approved laser technology for precise, lasting skin and hair results.",
+      "services": [
+        {
+          "id": "laser-hair-removal",
+          "name": "Laser Hair Removal",
+          "slug": "laser-hair-removal",
+          "overview": "Long-lasting reduction of unwanted hair using calibrated laser energy that targets follicles at the root — safe, effective and suitable for most body areas.",
+          "ideal_for": [
+            "Unwanted body or facial hair",
+            "Ingrown hair prone skin",
+            "Sensitive skin prone to shaving irritation",
+            "Long-term hair reduction goal"
+          ],
+          "what_to_expect": [
+            "Consultation and patch test",
+            "Cooling gel and laser application",
+            "Mild warmth sensation per pulse",
+            "6–8 sessions for optimal reduction",
+            "Intervals of 4–6 weeks between sessions"
+          ],
+          "images": [
+            "assets/images/services/laser/laser-hair-removal-1.webp"
+          ],
+          "category": "laser",
+          "is_flagship": true,
+          "is_inferred": false
+        },
+        {
+          "id": "full-body-laser-hair-removal",
+          "name": "Full Body Laser Hair Removal",
+          "slug": "full-body-laser-hair-removal",
+          "overview": "Comprehensive laser hair removal covering all major body zones in a structured session plan — an efficient solution for those seeking total body smoothness.",
+          "ideal_for": [
+            "Total body hair reduction",
+            "Time-efficient treatment plan",
+            "Consistent, uniform results",
+            "Combination area treatment"
+          ],
+          "what_to_expect": [
+            "Full body mapping and skin assessment",
+            "Zoned treatment across multiple sessions",
+            "Comfortable, air-cooled delivery",
+            "Progressive reduction with each session",
+            "Home care protocol provided"
+          ],
+          "images": [
+            "assets/images/services/laser/full-body-laser-hair-removal-1.webp"
+          ],
+          "category": "laser",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "q-switch-laser",
+          "name": "Q-Switch Laser",
+          "slug": "q-switch-laser",
+          "overview": "High-intensity nano-pulse laser energy that precisely shatters pigment in tattoos, age spots, sun damage and deep melasma — leaving surrounding skin unharmed.",
+          "ideal_for": [
+            "Tattoo removal",
+            "Age spots and sun spots",
+            "Deep pigmentation",
+            "Melasma unresponsive to other treatments"
+          ],
+          "what_to_expect": [
+            "Assessment of pigment depth and type",
+            "Numbing cream applied",
+            "Targeted laser pulses over the area",
+            "Mild redness resolving in hours",
+            "Multiple sessions for complete clearance"
+          ],
+          "images": [
+            "assets/images/services/laser/q-switch-laser-1.webp"
+          ],
+          "category": "laser",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "laser-skin-rejuvenation",
+          "name": "Laser Skin Rejuvenation",
+          "slug": "laser-skin-rejuvenation",
+          "overview": "Non-ablative laser treatment that stimulates collagen deep within the skin to progressively improve firmness, reduce fine lines and restore a youthful, even complexion.",
+          "ideal_for": [
+            "Fine lines and lax skin",
+            "Dull or aged complexion",
+            "Enlarged pores",
+            "Overall skin quality improvement"
+          ],
+          "what_to_expect": [
+            "Skin analysis and setting calibration",
+            "Comfortable warmth during treatment",
+            "No downtime — return to activities immediately",
+            "3–5 sessions for visible collagen response",
+            "Cumulative improvement over months"
+          ],
+          "images": [
+            "assets/images/services/laser/laser-skin-rejuvenation-1.webp"
+          ],
+          "category": "laser",
+          "note": "CONFIRM SERVICE IS OFFERED",
+          "is_flagship": false,
+          "is_inferred": true
+        },
+        {
+          "id": "laser-toning",
+          "name": "Laser Toning",
+          "slug": "laser-toning",
+          "overview": "Low-fluence Q-switched laser passes that gently and progressively even skin tone, reduce pigmentation and impart a brightened, glass-skin effect popular for South Asian skin.",
+          "ideal_for": [
+            "Dull or uneven complexion",
+            "Mild melasma",
+            "Post-inflammatory marks",
+            "Skin radiance improvement"
+          ],
+          "what_to_expect": [
+            "Quick, comfortable in-clinic session",
+            "No downtime required",
+            "Visible glow after first session",
+            "Course of 6–10 sessions recommended",
+            "Monthly maintenance thereafter"
+          ],
+          "images": [
+            "assets/images/services/laser/laser-toning-1.webp"
+          ],
+          "category": "laser",
+          "note": "CONFIRM SERVICE IS OFFERED",
+          "is_flagship": false,
+          "is_inferred": true
+        }
+      ]
+    },
+    {
+      "id": "permanent-makeup",
+      "label": "Permanent Makeup",
+      "slug": "permanent-makeup",
+      "tagline": "Semi-permanent artistry to enhance your natural features with precision and subtlety.",
+      "services": [
+        {
+          "id": "microblading",
+          "name": "Microblading",
+          "slug": "microblading",
+          "overview": "Hair-stroke tattooing technique that creates the look of full, natural brows by depositing pigment into the superficial skin layer — ideal for sparse or over-plucked eyebrows.",
+          "ideal_for": [
+            "Sparse or thin eyebrows",
+            "Gaps in brow hair",
+            "Alopecia-affected brows",
+            "Desire for defined brows without pencil"
+          ],
+          "what_to_expect": [
+            "Brow shape design and colour selection",
+            "Topical numbing for comfort",
+            "Hair-stroke application by trained artist",
+            "Touch-up at 6–8 weeks recommended",
+            "Lasts 12–18 months with care"
+          ],
+          "images": [
+            "assets/images/services/permanent-makeup/microblading-1.webp"
+          ],
+          "category": "permanent-makeup",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "lip-neutralization",
+          "name": "Lip Neutralization",
+          "slug": "lip-neutralization",
+          "overview": "A corrective PMU technique that neutralises and evens naturally dark, pigmented or discoloured lips — restoring a balanced, rosy tone without surgery.",
+          "ideal_for": [
+            "Dark or bluish lip pigmentation",
+            "Uneven lip colour",
+            "Post-smoking lip discolouration",
+            "Natural correction preference"
+          ],
+          "what_to_expect": [
+            "Colour theory analysis and pigment selection",
+            "Topical numbing applied",
+            "Layered pigment technique for even tone",
+            "Slight tenderness for 2–3 days",
+            "Full result visible after 4–6 weeks"
+          ],
+          "images": [
+            "assets/images/services/permanent-makeup/lip-neutralization-1.webp"
+          ],
+          "category": "permanent-makeup",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "lip-blush-pmu",
+          "name": "Lip Blush PMU",
+          "slug": "lip-blush-pmu",
+          "overview": "Semi-permanent lip colour treatment that adds a soft, natural-looking flush of colour, defines the lip border and gives the appearance of fuller, more vibrant lips.",
+          "ideal_for": [
+            "Desire for defined lip colour",
+            "Thin or pale lips",
+            "Uneven lip border",
+            "Low-maintenance beauty preference"
+          ],
+          "what_to_expect": [
+            "Personalised colour and shape consultation",
+            "Numbing cream for comfort",
+            "Soft shading technique applied",
+            "Colour settles 30% lighter after healing",
+            "Lasts 1–2 years with annual top-up"
+          ],
+          "images": [
+            "assets/images/services/permanent-makeup/lip-blush-pmu-1.webp"
+          ],
+          "category": "permanent-makeup",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "permanent-eyeliner",
+          "name": "Permanent Eyeliner",
+          "slug": "permanent-eyeliner",
+          "overview": "Precision pigment application along the lash line to create a defined, long-lasting eyeliner effect — enhancing the eyes without daily makeup effort.",
+          "ideal_for": [
+            "Contact lens wearers",
+            "Active lifestyle preference",
+            "Desire for defined eyes always",
+            "Difficulty applying eyeliner"
+          ],
+          "what_to_expect": [
+            "Line style design (lash enhancement to full liner)",
+            "Numbing gel applied to eyelid",
+            "Fine-tip precise application",
+            "Mild swelling for 24–48 hours",
+            "Lasts 2–4 years with periodic refresh"
+          ],
+          "images": [
+            "assets/images/services/permanent-makeup/permanent-eyeliner-1.webp"
+          ],
+          "category": "permanent-makeup",
+          "is_flagship": false,
+          "is_inferred": false
+        }
+      ]
+    },
+    {
+      "id": "dental",
+      "label": "Dental Care",
+      "slug": "dental",
+      "tagline": "Advanced dental care blending function, health and smile aesthetics.",
+      "services": [
+        {
+          "id": "dental-implants",
+          "name": "Dental Implants",
+          "slug": "dental-implants",
+          "overview": "Titanium implants surgically placed in the jawbone to provide a permanent, natural-feeling base for crowns — the gold standard for replacing missing teeth.",
+          "ideal_for": [
+            "Missing single or multiple teeth",
+            "Ill-fitting dentures",
+            "Preserving jawbone structure",
+            "Long-term tooth replacement"
+          ],
+          "what_to_expect": [
+            "X-ray and bone density assessment",
+            "Implant placement under local anaesthesia",
+            "Healing period of 3–6 months",
+            "Crown fitting on the healed implant",
+            "Care instructions and follow-up"
+          ],
+          "images": [
+            "assets/images/services/dental/dental-implants-1.webp",
+            "assets/images/services/dental/dental-implants-2.webp"
+          ],
+          "category": "dental",
+          "is_flagship": true,
+          "is_inferred": false
+        },
+        {
+          "id": "smile-design",
+          "name": "Smile Design",
+          "slug": "smile-design",
+          "overview": "A comprehensive aesthetic planning process that combines digital imaging, veneers, whitening and reshaping to design a smile that harmonises with your unique facial features.",
+          "ideal_for": [
+            "Desire for a complete smile makeover",
+            "Multiple cosmetic concerns",
+            "Special occasions",
+            "Improving smile confidence"
+          ],
+          "what_to_expect": [
+            "Digital smile preview before treatment",
+            "Customised treatment plan across modalities",
+            "Phased approach available",
+            "Combination of veneers, whitening, bonding",
+            "Long-lasting, natural-looking results"
+          ],
+          "images": [
+            "assets/images/services/dental/smile-design-1.webp"
+          ],
+          "category": "dental",
+          "is_flagship": true,
+          "is_inferred": false
+        },
+        {
+          "id": "teeth-whitening",
+          "name": "Teeth Whitening",
+          "slug": "teeth-whitening",
+          "overview": "Professional in-clinic teeth whitening using medical-grade bleaching agents to lighten teeth several shades in a single appointment — safely administered by our dental team.",
+          "ideal_for": [
+            "Stained or discoloured teeth",
+            "Coffee, tea or tobacco staining",
+            "Pre-event smile brightening",
+            "Improving smile confidence"
+          ],
+          "what_to_expect": [
+            "Shade assessment and goal-setting",
+            "Gum protection barrier applied",
+            "Whitening agent activated with light",
+            "60–90 minute session",
+            "Shade chart comparison post-treatment"
+          ],
+          "images": [
+            "assets/images/services/dental/teeth-whitening-1.webp"
+          ],
+          "category": "dental",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "porcelain-veneers",
+          "name": "Porcelain Veneers",
+          "slug": "porcelain-veneers",
+          "overview": "Ultra-thin custom porcelain shells bonded to the front of teeth to transform their colour, shape and size — offering a dramatic aesthetic improvement with minimal tooth reduction.",
+          "ideal_for": [
+            "Chipped or worn teeth",
+            "Gaps between front teeth",
+            "Permanently stained teeth",
+            "Irregular shape or size"
+          ],
+          "what_to_expect": [
+            "Digital veneer design mock-up",
+            "Minimal tooth preparation",
+            "Impressions sent to dental laboratory",
+            "Bonding appointment for final fit",
+            "Long-lasting with proper care"
+          ],
+          "images": [
+            "assets/images/services/dental/porcelain-veneers-1.webp"
+          ],
+          "category": "dental",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "clear-aligners",
+          "name": "Clear Aligners",
+          "slug": "clear-aligners",
+          "overview": "Removable, virtually invisible orthodontic aligners that gradually correct misaligned, crowded or gapped teeth without the discomfort and visibility of traditional braces.",
+          "ideal_for": [
+            "Mild to moderate misalignment",
+            "Teeth crowding or spacing",
+            "Adults seeking discreet correction",
+            "Relapse after previous orthodontics"
+          ],
+          "what_to_expect": [
+            "Digital 3D scan of teeth",
+            "Treatment simulation and timeline",
+            "New aligner sets every 1–2 weeks",
+            "Check-ins at regular intervals",
+            "Retainer phase after alignment"
+          ],
+          "images": [
+            "assets/images/services/dental/clear-aligners-1.webp"
+          ],
+          "category": "dental",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "braces",
+          "name": "Braces",
+          "slug": "braces",
+          "overview": "Traditional and ceramic orthodontic braces for comprehensive teeth straightening — a reliable, clinically proven solution for all levels of misalignment and bite issues.",
+          "ideal_for": [
+            "Moderate to severe misalignment",
+            "Complex bite correction",
+            "Children and adolescents",
+            "Cost-effective orthodontics"
+          ],
+          "what_to_expect": [
+            "Orthodontic assessment and X-rays",
+            "Bracket bonding appointment",
+            "Monthly adjustment visits",
+            "Duration 12–24 months typically",
+            "Retainer provided at end of treatment"
+          ],
+          "images": [
+            "assets/images/services/dental/braces-1.webp"
+          ],
+          "category": "dental",
+          "is_flagship": false,
+          "is_inferred": false
+        },
+        {
+          "id": "root-canal-treatment",
+          "name": "Root Canal Treatment",
+          "slug": "root-canal-treatment",
+          "overview": "Specialist endodontic treatment to remove infection from the tooth's root canal system, relieving pain and saving the natural tooth from extraction.",
+          "ideal_for": [
+            "Severe toothache",
+            "Infected or abscessed tooth",
+            "Sensitivity to hot and cold",
+            "Saving a damaged tooth"
+          ],
+          "what_to_expect": [
+            "X-ray to assess infection extent",
+            "Local anaesthesia for complete comfort",
+            "Canal cleaning and shaping",
+            "Filling and sealing of canals",
+            "Crown placement recommended after"
+          ],
+          "images": [
+            "assets/images/services/dental/root-canal-treatment-1.webp"
+          ],
+          "category": "dental",
+          "note": "CONFIRM SERVICE IS OFFERED",
+          "is_flagship": false,
+          "is_inferred": true
+        },
+        {
+          "id": "scaling-and-polishing",
+          "name": "Scaling & Polishing",
+          "slug": "scaling-and-polishing",
+          "overview": "Professional dental cleaning to remove tartar, plaque and surface stains — an essential preventive treatment for gum health and a brighter, fresher smile.",
+          "ideal_for": [
+            "Routine oral hygiene maintenance",
+            "Tartar build-up",
+            "Gum sensitivity or bleeding",
+            "Pre-treatment cleaning"
+          ],
+          "what_to_expect": [
+            "Full mouth assessment",
+            "Ultrasonic scaling to remove deposits",
+            "Polishing for smooth, clean surfaces",
+            "Personalised home care advice",
+            "Recommended every 6 months"
+          ],
+          "images": [
+            "assets/images/services/dental/scaling-and-polishing-1.webp"
+          ],
+          "category": "dental",
+          "note": "CONFIRM SERVICE IS OFFERED",
+          "is_flagship": false,
+          "is_inferred": true
+        }
+      ]
+    }
+  ]
+}

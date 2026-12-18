@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+  <rect width="900" height="700" fill="#FAF3DE"/>
+  <!-- hairline border -->
+  <rect x="1" y="1" width="898" height="698" fill="none" stroke="#C5A15E" stroke-width="0.75" opacity="0.4"/>
+  <!-- label -->
+  <text
+    x="450" y="344"
+    font-family="Georgia, serif"
+    font-size="22px"
+    fill="#2F4A38"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    opacity="0.85"
+  >About – Our Story</text>
+  <!-- gold divider -->
+  <line x1="390" y1="364" x2="510" y2="364" stroke="#C5A15E" stroke-width="0.8" opacity="0.6"/>
+  <!-- 3-leaf ornament -->
+  
+  <g opacity="0.18" transform="translate(450,386) scale(0.6)">
+    <ellipse cx="0"   cy="-22" rx="6" ry="13" fill="#2F4A38" transform="rotate(-20)"/>
+    <ellipse cx="0"   cy="-22" rx="6" ry="13" fill="#2F4A38" transform="rotate(20)"/>
+    <ellipse cx="0"   cy="-22" rx="6" ry="13" fill="#2F4A38"/>
+    <line x1="0" y1="0" x2="0" y2="10" stroke="#2F4A38" stroke-width="1.5"/>
+  </g>
+
+  <!-- dimension label -->
+  <text
+    x="450" y="686"
+    font-family="monospace"
+    font-size="11px"
+    fill="#2F4A38"
+    text-anchor="middle"
+    opacity="0.45"
+  >900 × 700 · Max Esthetics placeholder</text>
+</svg>
