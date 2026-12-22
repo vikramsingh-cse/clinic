@@ -11,7 +11,7 @@ const ROOT = path.resolve(__dirname, '..');
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/services.json'), 'utf8'));
 
 // Domain constant
-const SITE_DOMAIN = 'https://www.maxestheticsjaipur.com';
+const SITE_DOMAIN = 'https://maxesthetics.in';
 
 // Clinic Contact Constants
 const CLINIC = {
